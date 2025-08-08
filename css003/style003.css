@@ -1,0 +1,179 @@
+@charset "utf-8";
+body{
+  margin: 0;
+  background-color: #9a9c97;
+  font-family:sans-serif;
+
+}
+
+header{
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 5;
+  width: 100%;
+  justify-content: space-between;
+  display: flex;
+  align-items: center;
+  .logo{
+  img{
+    display: block;
+    height: 104px;
+  }
+}
+
+nav{
+ ul{
+  display: flex;
+  gap: 50px;
+  list-style: none;
+  align-items: center;
+  img{
+    height: 40px;
+    width: 40px;
+    border-radius: 5px;
+  }
+ } 
+
+.button{
+  font-size: 15px;
+  color: #ece7e9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  margin: 1px;
+
+}
+a{
+  &:hover{
+    img{
+    height: 60px;
+    width: 60px;
+    margin: -20px;
+  }
+  span{
+    margin-top: 20px;
+  }
+  }
+}
+}
+}
+main{
+  margin-top: 104px;
+  h2{
+    color: #ece7e9;
+    font-size: 42px;
+    letter-spacing: 0.1em;
+    font-family: 'Noto Sans JP', sans-serif;
+    text-align: center;
+    &::after{
+      content: "";
+      display: block;
+      background-color: #a83d49;
+      margin: auto;
+      width: 50px;
+      height: 4px;
+      margin-bottom: 50px;
+    }
+  }
+.form-box{
+  border-radius: 15px;
+  text-align: center;
+  margin: 0 auto 100px;
+  border: 1px solid #4c4951;
+  padding: 50px;
+  background-color: #4c4951;
+  max-width: 640px;
+}
+.form-item{
+display: grid;
+gap: 10px;
+label{
+  color: #ece7e9;  
+  font-size: 25px;
+  }
+  + .form-item{
+    margin-top: 30px;
+  }
+  input,
+  textarea{
+    border: 1px solid #ece7e9;
+    padding: 0.8em 0.5em;
+    border-radius: 15px;
+  }
+  input{
+    height: 50px;
+  }
+}
+textarea{
+  resize: none;
+}
+
+.warning {
+  color: red;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+button{
+  font-size: 30px;
+  display: inline-block;
+  color: #1f1f1f;
+  background-color: #ece7e9;
+  border: none;
+  border-radius: 15px;
+  &:hover{
+    background-color: #a83d49;
+    color: #ece7e9;
+    }
+  }
+}
+footer{
+  justify-content: space-between;
+  display: flex;
+  background-color: #ece7e9;
+  z-index: 5;
+.logo{
+  img{
+    display: block;
+    height: 104px;
+  }
+}
+
+nav{
+ ul{
+  display: flex;
+  gap: 35px;
+  list-style: none;
+  align-items: center;
+  img{
+  width: 40px;
+  border-radius: 5px;
+  padding: 4px;
+  }
+  }
+ } 
+
+.button{
+  font-size: 15px;
+  color: #1f1f1f;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  margin: 1px;
+}
+.button{
+  &:hover{
+    img{
+    height: 60px;
+    width: 60px;
+    margin: -20px;
+  }
+  span{
+    margin-top: 20px;
+  }
+  }
+}
+}
